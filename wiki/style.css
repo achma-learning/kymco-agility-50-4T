@@ -284,6 +284,11 @@ h3:hover .anchor-link {
 
 .card a:hover { text-decoration: underline; }
 
+/* Contact details inside a card (tel / mail links stay inline) */
+.contact-tagline { margin-top: -0.25rem; color: var(--text-muted); font-size: 0.9rem; }
+.contact-list { list-style: none; padding: 0; margin: 0.75rem 0 0; font-size: 0.9rem; line-height: 1.7; }
+.card .contact-list a { display: inline; margin-top: 0; }
+
 /* ---- Badges ---- */
 .badge {
   display: inline-block;
