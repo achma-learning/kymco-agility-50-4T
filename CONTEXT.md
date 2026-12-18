@@ -33,6 +33,7 @@ _Last synced: 2026-06-16 @ dc907d7_
 - `wiki/diagnostics.html` — Design notes + live-PID table for the planned ESP32 + L9637D K-Line reader (not built). All K-Line / OBD content lives here now.
 - `wiki/guides.html`, `troubleshooting.html`, `parts.html`, `seasonal.html`, `pre-ride.html` — Reference content. Pure HTML, no logic.
 - `wiki/favicon.svg` — Inline SVG favicon, injected by `nav.js`.
+- `wiki/img/logos/` — Web-sized KYMCO wordmark (nav + home hero, on a white plate so the blue reads on the dark theme) and Agility logo (home hero). Full-size originals + vector sources (`.eps`, `.cdr`) archived in `guides-docs/logos/`.
 - `guides-docs/` — Original Kymco PDFs, scanned manual/passport PNGs, and the two generated `cover-*.jpg` thumbnails. Source material; only `documents.html` and `manuals.html` link a few of these on purpose.
 - `idea*.md`, `suggestion*`, `kymco_agility_k_line_ai_system_architecture.svg` — Brainstorms for the unbuilt ESP32/AI side project. Not part of the live site.
 
@@ -42,6 +43,7 @@ _Last synced: 2026-06-16 @ dc907d7_
 - **Vanilla JS only.** Keep `nav.js` an ES5-compatible IIFE — it runs on cheap Android browsers with bad signal.
 - **Add a wiki page → update BOTH arrays in `wiki/nav.js`** (`pages` and `searchIndex`). Forgetting one is the most common drift.
 - **Mobile-first.** Every page must read fine one-handed at ~375px.
+- **Unofficial-site disclaimer is mandatory.** It's appended to every `<footer>` by `nav.js` (single source) and shown as a callout on `index.html`. Every new page needs a `<footer>` so it gets the notice. Don't remove it — the KYMCO/Agility logos are used on that basis.
 - **Two pages, two truths — don't conflate them:**
   - `maintenance.html` = **Marrakech-adjusted recommendations** (intervals deliberately shorter than factory). Don't "correct" the Marrakech column back to OEM.
   - `specs.html` = **factory / OEM truth** from the official manual. Don't "upgrade" its fluids to the Marrakech 10W-40 — the OEM revert was deliberate (2026-06-16).
