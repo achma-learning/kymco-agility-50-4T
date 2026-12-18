@@ -48,7 +48,9 @@
   var nav = document.getElementById('nav');
   if (nav) {
     nav.innerHTML =
-      '<a class="logo" href="' + home + '">Kymco Agility 50 4T <span>Marrakech Wiki</span></a>' +
+      '<a class="logo" href="' + home + '">' +
+        '<img class="logo-mark" src="' + prefix + 'img/logos/kymco-logo.png" width="105" height="18" alt="KYMCO">' +
+        '<b class="logo-title">Agility 50 4T</b> <span>Marrakech Wiki</span></a>' +
       '<input type="checkbox" id="nav-toggle" class="nav-toggle-cb">' +
       '<label for="nav-toggle" class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>' +
       '<ul>' + links + '</ul>' +
@@ -122,6 +124,17 @@
 
   // Add anchor links to h2 and h3 elements
   document.addEventListener('DOMContentLoaded', function() {
+    // Unofficial-site disclaimer — one source of truth, appended to every page footer
+    var footer = document.querySelector('footer');
+    if (footer && !footer.querySelector('.disclaimer')) {
+      var d = document.createElement('p');
+      d.className = 'disclaimer';
+      d.innerHTML = 'Site personnel <strong>non officiel</strong> — non affilié à KYMCO (Kwang Yang Motor Co.) ni à ses distributeurs. ' +
+        'Les logos et marques KYMCO / Agility appartiennent à leurs propriétaires respectifs. ' +
+        '<em>[Unofficial personal website — not affiliated with or endorsed by KYMCO.]</em>';
+      footer.appendChild(d);
+    }
+
     var headings = document.querySelectorAll('main h2[id], main h3[id]');
     headings.forEach(function(h) {
       var link = document.createElement('a');
