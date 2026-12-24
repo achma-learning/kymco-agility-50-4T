@@ -78,7 +78,7 @@
   var searchIndex = [
     { title: 'Home', url: home, keywords: 'home dashboard overview quick reference' },
     { title: 'Pre-Ride Checklist', url: prefix + 'pre-ride.html', keywords: 'pre-ride checklist every ride weekly oil tire brake lights fuel throttle' },
-    { title: 'Maintenance Schedule', url: prefix + 'maintenance.html', keywords: 'maintenance schedule interval oil filter valve cvt belt brake battery tire carburateur carburetor nettoyage cleaning garantie warranty pneu michelin city grip ouipneus haute pression usage severe' },
+    { title: 'Maintenance Schedule', url: prefix + 'maintenance.html', keywords: 'maintenance schedule interval oil filter valve cvt belt brake battery tire carburateur carburetor nettoyage cleaning garantie warranty pneu michelin city grip indice de charge load index video youtube playlist guide ouipneus haute pression usage severe' },
     { title: 'How-To Guides', url: prefix + 'guides.html', keywords: 'guide how to engine oil change gear oil air filter tire pressure carburetor pilot jet cvt belt roller brake caliper throttle cable spark plug' },
     { title: 'Troubleshooting', url: prefix + 'troubleshooting.html', keywords: 'troubleshoot problem wont start no start poor acceleration hesitation noise ticking grinding squealing overheating overheat' },
     { title: 'Specifications', url: prefix + 'specs.html', keywords: 'specs specifications engine valve torque fluids oil tire brake electrical battery fuse dimensions weight oem factory marrakech' },
