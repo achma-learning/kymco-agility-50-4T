@@ -4,13 +4,13 @@ _Last synced: 2026-06-16 @ dc907d7_
 ## 1. What This Is (Plain English)
 - **In one sentence:** A static website that's basically a personal maintenance manual for my Kymco Agility 50 4T scooter, tuned for Marrakech's heat and dust.
 - **Why it exists:** Factory service intervals assume mild European weather. Mine lives in 40 °C+ summers, fine Saharan dust, and stop-and-go traffic — so I keep a wiki of shortened intervals, known failure modes, and how-to guides I can pull up on my phone in the garage.
-- **Who uses it:** Just me (and any friend with the same bike). Public-readable on GitHub Pages (`https://achma-learning.github.io/moto/`), but it's a personal logbook in spirit.
+- **Who uses it:** Just me (and any friend with the same bike). Public-readable on GitHub Pages (`https://achma-learning.github.io/kymco-agility-50-4T/`), but it's a personal logbook in spirit.
 - **Vibe:** Polished personal tool. Hand-written HTML, no build step — the content *is* the product. Parts are bilingual French/English (especially `wiki/maintenance.html`).
 
 ## 2. How To Run It
 - **Setup once:** Nothing to install. Clone the repo. No package manager, no dependencies, no `.env`.
 - **Run dev:** Open `index.html` in a browser. For correct nav paths, serve it: `python3 -m http.server` from the repo root, then visit `http://localhost:8000/`. `file://` mostly works too.
-- **Build / deploy:** No build. Push to `main` → GitHub Pages serves it at `achma-learning.github.io/moto/`. There is **no** `.github/workflows/` — Pages is wired up in repo settings, not CI. Work on feature branches (`claude/...`), merge to `main` via PR.
+- **Build / deploy:** No build. Push to `main` → GitHub Pages serves it at `achma-learning.github.io/kymco-agility-50-4T/`. There is **no** `.github/workflows/` — Pages is wired up in repo settings, not CI. Work on feature branches (`claude/...`), merge to `main` via PR.
 - **Required env vars:** None.
 
 ## 3. Tech Stack
